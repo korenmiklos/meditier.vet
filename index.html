@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>meditier.vet</title>
+  <meta name="description" content="Achtsame Tiermedizin. Ruhig, klar, verbunden. Coming soon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink: #0B1F17;
+      --paper: #F7F4EF;
+      --mist: rgba(247,244,239,0.10);
+      --mist2: rgba(247,244,239,0.14);
+      --muted: rgba(247,244,239,0.78);
+      --muted2: rgba(247,244,239,0.64);
+      --shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+    *{ box-sizing: border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--paper);
+      background: #06110D;
+    }
+    .hero{
+      min-height:100vh;
+      position:relative;
+      background: url("hero.jpg") center/cover no-repeat;
+      background-position: center center;
+      display:flex;
+      align-items:flex-end;
+      padding: clamp(22px, 4vw, 72px);
+    }
+    .hero::before{
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(180deg, rgba(6,17,13,0.35) 0%, rgba(6,17,13,0.65) 70%, rgba(6,17,13,0.85) 100%);
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    .frame{
+      width: min(980px, 100%);
+      display:grid;
+      gap: clamp(14px, 2vw, 22px);
+      grid-template-columns: 1fr;
+      position: relative;
+      z-index: 1;
+    }
+    .markline{
+      display:flex;
+      align-items:flex-start;
+      gap: 14px;
+    }
+    .rule{
+      width: 1px;
+      height: 80px;
+      background: rgba(247,244,239,0.32);
+      margin-top: 8px;
+      flex: 0 0 auto;
+    }
+    .panel{
+      max-width: 820px;
+      padding: 0;
+    }
+    .kicker{
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted2);
+      margin: 0 0 10px 0;
+    }
+    h1{
+      margin: 0 0 12px 0;
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 700;
+      font-style: italic;
+      font-size: clamp(48px, 12vw, 120px);
+      line-height: 0.92;
+      letter-spacing: -0.5px;
+      color: var(--paper);
+    }
+    .lead{
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      font-size: clamp(17px, 4vw, 24px);
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--paper);
+      max-width: 42ch;
+    }
+    .meta{
+      display:flex;
+      align-items:baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .pill{
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(247,244,239,0.86);
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(247,244,239,0.20);
+      background: rgba(0,0,0,0.10);
+    }
+    .domain{
+      font-size: 13px;
+      color: rgba(247,244,239,0.70);
+      letter-spacing: 0.06em;
+    }
+    .footerhint{
+      margin-top: 16px;
+      font-size: 12px;
+      color: rgba(247,244,239,0.55);
+    }
+
+    @media (min-width: 480px){
+      .hero::before{
+        opacity: 0.7;
+      }
+    }
+    
+    @media (min-width: 768px){
+      .hero{ 
+        align-items:center;
+      }
+      .hero::before{
+        opacity: 0.4;
+        background: linear-gradient(180deg, rgba(6,17,13,0.15) 0%, rgba(6,17,13,0.40) 55%, rgba(6,17,13,0.60) 100%);
+      }
+      .rule{ height: 140px; margin-top: 12px; }
+      .lead{ color: var(--muted); }
+    }
+    
+    @media (min-width: 1024px){
+      .hero::before{
+        opacity: 0.2;
+        background: linear-gradient(180deg, rgba(6,17,13,0.10) 0%, rgba(6,17,13,0.30) 55%, rgba(6,17,13,0.45) 100%);
+      }
+    }
+    
+    @media (min-width: 1280px){
+      .hero::before{
+        opacity: 0;
+        background: 
+          radial-gradient(1200px 700px at 18% 32%, rgba(247,244,239,0.10), rgba(247,244,239,0.00) 60%),
+          linear-gradient(180deg, rgba(6,17,13,0.15) 0%, rgba(6,17,13,0.55) 55%, rgba(6,17,13,0.78) 100%);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero" role="main" aria-label="Meditier landing page">
+    <div class="frame">
+      <div class="markline">
+        <div class="rule" aria-hidden="true"></div>
+        <section class="panel" aria-label="Intro">
+          <h1>Meditier</h1>
+          <p class="lead">Achtsame Tiermedizin für Menschen, die mit ihren Tieren ruhig und verbunden leben wollen.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
