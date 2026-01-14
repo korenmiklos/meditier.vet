@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Samoyed face -->
+  <!-- Head -->
+  <ellipse cx="32" cy="34" rx="20" ry="22" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+  
+  <!-- Ears -->
+  <ellipse cx="18" cy="20" rx="7" ry="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+  <ellipse cx="46" cy="20" rx="7" ry="10" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+  
+  <!-- Ear inner -->
+  <ellipse cx="18" cy="22" rx="4" ry="6" fill="#F5F5F5"/>
+  <ellipse cx="46" cy="22" rx="4" ry="6" fill="#F5F5F5"/>
+  
+  <!-- Eyes -->
+  <circle cx="24" cy="30" r="3" fill="#2C2C2C"/>
+  <circle cx="40" cy="30" r="3" fill="#2C2C2C"/>
+  
+  <!-- Eye sparkles -->
+  <circle cx="25" cy="29" r="1" fill="#FFFFFF"/>
+  <circle cx="41" cy="29" r="1" fill="#FFFFFF"/>
+  
+  <!-- Nose -->
+  <ellipse cx="32" cy="38" rx="3.5" ry="3" fill="#2C2C2C"/>
+  
+  <!-- Mouth -->
+  <path d="M 32 38 Q 28 42 26 40" stroke="#2C2C2C" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 32 38 Q 36 42 38 40" stroke="#2C2C2C" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Fluffy cheeks -->
+  <circle cx="16" cy="36" r="6" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="48" cy="36" r="6" fill="#FFFFFF" opacity="0.6"/>
+</svg>
